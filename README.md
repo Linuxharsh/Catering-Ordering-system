@@ -27,4 +27,4 @@ This is a web-based catering ordering system built with HTML, CSS, and JavaScrip
 
 - HTML/: Contains all HTML pages
 - css/: Stylesheets
-- js/: JavaScript files for functionality"# Catering-Ordering-system"  
+- js/: JavaScript files for functionality
